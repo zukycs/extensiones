@@ -1,0 +1,17 @@
+#tads,
+#tadsb,
+#bottomads,
+.commercial-unit-desktop-top,
+.cu-container,
+.AdHolder,
+.s-result-item:has(.puis-sponsored-label-text),
+[cel_widget_id*="adplacements"],
+div[id^="ape_"],
+#masthead-ad,
+ytd-ad-slot-renderer,
+ytd-rich-item-renderer:has(ytd-ad-slot-renderer),
+ytd-companion-slot-renderer,
+ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"],
+shreddit-ad-post {
+  display: none !important;
+}

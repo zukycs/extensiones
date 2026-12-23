@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube custom",
+  "version": "6",
+  "description": "YouTube como a mí me gusta. Cada cambio se puede apagar.",
+  "permissions": ["storage"],
+  "action": { "default_icon": "icon.png", "default_popup": "popup.html" },
+  "icons": { "128": "icon.png" },
+  "content_scripts": [
+    { "matches": ["*://www.youtube.com/*"], "js": ["settings.js"], "run_at": "document_start" },
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "css": ["youtube.css"],
+      "js": ["youtube.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

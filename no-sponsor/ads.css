@@ -1,0 +1,8 @@
+ins.adsbygoogle,
+[id^="google_ads_iframe"],
+[id^="div-gpt-ad"],
+iframe[src*="doubleclick.net"],
+.OUTBRAIN,
+[id^="taboola-"] {
+  display: none !important;
+}

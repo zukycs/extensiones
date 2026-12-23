@@ -1,0 +1,70 @@
+/* Cada bloque se apaga si su nombre está en <html data-yc-off="..."> */
+
+html:not([data-yc-off~="shorts"]) {
+  ytd-reel-shelf-renderer,
+  ytd-rich-shelf-renderer[is-shorts],
+  grid-shelf-view-model,
+  ytd-video-renderer:has(a[href^="/shorts"]),
+  yt-tab-shape[tab-title="Shorts"],
+  ytd-guide-entry-renderer:has(a[title="Shorts"]) { display: none !important }
+}
+
+html:not([data-yc-off~="chips"]) {
+  ytd-feed-filter-chip-bar-renderer,
+  yt-chip-cloud-renderer,
+  yt-related-chip-cloud-renderer,
+  chip-bar-view-model { display: none !important }
+  #frosted-glass { height: 56px !important }
+}
+
+html:not([data-yc-off~="miniguide"]) {
+  ytd-mini-guide-renderer { display: none !important }
+  ytd-app[mini-guide-visible] ytd-page-manager { margin-left: 0 !important }
+}
+
+html:not([data-yc-off~="buttons"]) {
+  #voice-search-button,
+  ytd-masthead #end #buttons > :not(:last-child),
+  #sponsor-button,
+  ytd-watch-metadata #top-level-buttons-computed > yt-button-view-model,
+  #flexible-item-buttons > :not(:has([aria-label^="Añadir"], [aria-label^="Guardar"], [aria-label^="Save"])),
+  ytd-merch-shelf-renderer { display: none !important }
+}
+
+html:not([data-yc-off~="player"]) {
+  #cinematics-container,
+  .ytp-prev-button,
+  .ytp-next-button,
+  .ytp-size-button,
+  .ytp-remote-button,
+  .ytp-miniplayer-button,
+  .ytp-pip-button,
+  .ytp-fullscreen-button,
+  .ytp-autonav-toggle,
+  .ytp-ce-element,
+  .ytp-cards-button,
+  .ytp-cards-teaser,
+  .ytp-paid-content-overlay,
+  .branding-img-container { display: none !important }
+}
+
+html:not([data-yc-off~="promos"]) {
+  yt-tab-shape[tab-title="Publicaciones"],
+  yt-tab-shape[tab-title="Posts"],
+  ytd-feed-nudge-renderer,
+  ytd-statement-banner-renderer,
+  ytd-mealbar-promo-renderer,
+  yt-mealbar-promo-renderer { display: none !important }
+}
+
+html:not([data-yc-off~="description"]) {
+  #fixed-side-menu,
+  ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-structured-description"] { display: none !important }
+}
+
+#zd { margin-top: 12px; padding: 12px; border-radius: 12px; background: #ffffff1a; color: #f1f1f1; font: 14px/20px Roboto, Arial, sans-serif; white-space: pre-wrap; overflow: hidden; max-height: 60px; cursor: pointer }
+#zd.o { max-height: none }
+#zd a { color: #3ea6ff }
+#zd[hidden] { display: none }
+html:not([dark]) #zd { background: #0000000d; color: #0f0f0f }
+html:not([dark]) #zd a { color: #065fd4 }

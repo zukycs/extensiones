@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Twitch custom",
+  "version": "3",
+  "description": "Twitch más limpio y gris, y recoge solo el cofre de puntos.",
+  "icons": { "128": "icon.png" },
+  "content_scripts": [{ "matches": ["*://www.twitch.tv/*"], "css": ["style.css"], "js": ["content.js"] }]
+}

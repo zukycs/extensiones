@@ -1,0 +1,68 @@
+html:not([data-zoff]) {
+  color-scheme: dark;
+  --chds-color-background-base: #151617 !important;
+  --chds-color-background-low: #1f2123 !important;
+  --chds-color-background-mid: #34373a !important;
+  --chds-color-background-high: #e9e9e8 !important;
+  --chds-color-content-high: #e9e9e8 !important;
+  --chds-color-content-mid: #a3a5a8 !important;
+  --chds-color-content-low: #6f7276 !important;
+  --chds-color-content-onhigh: #151617 !important;
+  --chds-color-brand-high: #7fe3d2 !important;
+  --chds-color-brand-low: #1c7f70 !important;
+  --chds-color-brand-mid: #35bfa9 !important;
+  --chds-color-brand-subtle: #16302c !important;
+  --chds-color-lime-high: #a9dc9a !important;
+  --chds-color-lime-mid: #7cc66c !important;
+  --chds-color-lime-low: #2c3b1c !important;
+  --chds-color-blue-high: #a9bcff !important;
+  --chds-color-blue-mid: #8aa2ff !important;
+  --chds-color-blue-low: #234a66 !important;
+  --chds-color-blue-subtle: #1b2238 !important;
+  --chds-color-magenta-high: #ff9ccb !important;
+  --chds-color-magenta-mid: #ff7ab0 !important;
+  --chds-color-magenta-low: #5c2440 !important;
+  --chds-color-magenta-subtle: #331a27 !important;
+  --chds-color-negative-high: #ff9d94 !important;
+  --chds-color-negative-mid: #ff7468 !important;
+  --chds-color-negative-low: #8a3a34 !important;
+  --chds-color-orange-high: #ffc37d !important;
+  --chds-color-orange-mid: #f0a04a !important;
+  --chds-color-orange-low: #5e4012 !important;
+  --chds-color-pink-high: #f09df1 !important;
+  --chds-color-pink-mid: #f277c3 !important;
+  --chds-color-pink-low: #5c2746 !important;
+  --chds-color-positive-high: #9fdc8e !important;
+  --chds-color-positive-mid: #6cc862 !important;
+  --chds-color-positive-low: #2c5c2d !important;
+  --chds-color-purple-high: #dcb1e6 !important;
+  --chds-color-purple-mid: #c98fd0 !important;
+  --chds-color-purple-low: #4d2c53 !important;
+  --chds-color-purple-subtle: #2d2138 !important;
+  --chds-color-warning-high: #f0c47c !important;
+  --chds-color-warning-mid: #e0b04a !important;
+  --chds-color-warning-low: #6b5410 !important;
+  --chds-color-warning-subtle: #33290f !important;
+  --bs-body-bg: #151617 !important;
+  --bs-body-color: #e9e9e8 !important;
+  --bs-border-color: #34373a !important;
+  --bs-white: #151617 !important;
+  --bs-secondary-bg: #1f2123 !important;
+  --bs-tertiary-bg: #1f2123 !important;
+  --bs-emphasis-color: #e9e9e8 !important;
+  iframe {
+    color-scheme: light;
+  }
+  :is([class*="HeaderWrapper__container"], [class*="Header__container"]) {
+    background: #151617 !important;
+  }
+  :is(wallapop-carousel, [class*="imageCounter"]) {
+    --chds-color-content-onhigh: #fff !important;
+  }
+  [class*="carousel__dot__"] {
+    background-color: #fff !important;
+  }
+  path[fill="#253238" i] {
+    fill: #e9e9e8 !important;
+  }
+}

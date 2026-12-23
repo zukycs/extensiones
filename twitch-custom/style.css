@@ -1,0 +1,105 @@
+.tw-root--theme-dark,
+.tw-root--theme-dark .dark-theme,
+.tw-root--theme-dark .tw-root--theme-dark {
+  --color-background-body: #0f1011 !important;
+  --color-background-base: #151617 !important;
+  --color-background-top-nav: #151617 !important;
+  --color-background-modal: #151617 !important;
+  --color-background-chat-alt: #151617 !important;
+  --color-background-alt: #1c1d1f !important;
+  --color-background-alt-2: #1c1d1f !important;
+  --color-background-input: #1c1d1f !important;
+  --color-background-accent-alt-2: #1c1d1f !important;
+  --color-background-float: #222426 !important;
+  --color-background-accent-alt: #222426 !important;
+  --color-background-pill: #2c2e31 !important;
+  --color-background-accent: #2c2e31 !important;
+  --color-background-button: #2c2e31 !important;
+  --color-background-button-primary-default: #2c2e31 !important;
+  --color-background-button-brand: #2c2e31 !important;
+  --color-background-interactable-selected: #3a3d41 !important;
+  --color-background-button-hover: #3a3d41 !important;
+  --color-background-button-focus: #3a3d41 !important;
+  --color-background-button-active: #3a3d41 !important;
+  --color-background-button-primary-hover: #3a3d41 !important;
+  --color-background-button-primary-active: #3a3d41 !important;
+  --color-background-button-brand-hover: #3a3d41 !important;
+  --color-background-button-brand-active: #3a3d41 !important;
+  --color-background-brand: #e9e9e8 !important;
+  --color-background-range-fill: #e9e9e8 !important;
+  --color-background-progress-status: #e9e9e8 !important;
+  --color-background-progress-countdown-status: #e9e9e8 !important;
+  --color-background-toggle-handle-checked: #e9e9e8 !important;
+  --color-background-toggle-handle-checked-hover: #e9e9e8 !important;
+  --color-background-input-checked: #e9e9e8 !important;
+  --color-background-input-checkbox-checked: #e9e9e8 !important;
+  --color-border-base: #ffffff14 !important;
+  --color-text-alt: #d6d7d9 !important;
+  --color-text-alt-2: #a3a5a8 !important;
+  --color-border-input-focus: #8d9096 !important;
+  --color-text-toggle-checked-icon: #111 !important;
+  --color-accent: #e9e9e8 !important;
+  --color-twitch-purple: #e9e9e8 !important;
+  --color-fill-brand: #e9e9e8 !important;
+  --color-border-brand: #e9e9e8 !important;
+  --color-border-tab-active: #e9e9e8 !important;
+  --color-border-tab-hover: #e9e9e8 !important;
+  --color-border-tab-focus: #e9e9e8 !important;
+  --color-border-interactable-selected: #e9e9e8 !important;
+  --color-border-range-handle: #e9e9e8 !important;
+  --color-border-toggle-checked: #e9e9e8 !important;
+  --color-border-input-checkbox-checked: #e9e9e8 !important;
+  --color-text-brand: #e9e9e8 !important;
+  --color-text-link: #e9e9e8 !important;
+  --color-text-link-hover: #e9e9e8 !important;
+  --color-text-link-visited: #e9e9e8 !important;
+  --color-text-link-active: #e9e9e8 !important;
+  --color-text-link-focus: #e9e9e8 !important;
+  --color-text-button-text: #e9e9e8 !important;
+  --color-text-tab-active: #e9e9e8 !important;
+}
+.navigation-link.active,
+.navigation-link.active * {
+  color: #fff !important;
+}
+.navigation-link__active-indicator {
+  background: #fff !important;
+}
+.tw-tag,
+.common-centered-column h1,
+[data-a-target="live-channels-header"],
+li:has(
+  > :is(
+    [data-a-target="following-overview-tab"],
+    [data-a-target="following-live-tab"],
+    [data-a-target="following-videos-tab"]
+  )
+),
+.top-nav__prime,
+.top-nav__menu
+  div:has(> div [data-a-target="top-nav-get-bits-button"]):not(:has([data-a-target="user-menu-toggle"])),
+.top-nav__menu div:has(+ div [data-a-target="user-menu-toggle"]):not(:has([aria-label])),
+#live-channel-stream-information
+  :is(
+    [data-a-target="gift-button"],
+    [data-a-target="top-nav-get-bits-button"],
+    .tw-new-item-indicator__container
+  ),
+[data-a-target="bits-button"],
+#twilight-sticky-footer-root,
+[data-a-target$="banner-ad-slot"],
+.front-page-carousel,
+.community-highlight-stack__card,
+.chat-room__content > div:first-child:not(:has([role="log"])),
+.side-nav [aria-label^="Rachas de"],
+.side-nav [aria-label*="Streak" i],
+.side-nav-section:not([aria-label="Canales que sigo"], [aria-label*="ollowed"]) {
+  display: none !important;
+}
+.chat-line__message {
+  border-bottom: 1px solid #fff1;
+}
+.tw-avatar,
+.tw-avatar img {
+  border-radius: 6px !important;
+}
